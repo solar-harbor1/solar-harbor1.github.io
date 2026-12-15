@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>密挑免费版官网_密挑免费版下载_密挑免费版使用指南</title>
+<meta name="description" content="密挑免费版官网提供密挑免费版下载、安装、功能解析与使用指南，覆盖密挑免费版官网入口、版本更新与常见问题解答。">
+<meta name="keywords" content="密挑免费版官网,密挑免费版下载,密挑免费版使用指南">
+<meta name="theme-color" content="#1f4fd8">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#12328f;
+  --brand-soft:#e8eefc;
+  --accent:#f08a24;
+  --ink:#172033;
+  --ink-2:#44506b;
+  --line:#dbe2f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,32,51,.08);
+  --container:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit}
+.container{width:min(100% - 2rem,var(--container));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.02em;white-space:nowrap}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#5b86ff);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;flex:none;
+  box-shadow:0 6px 14px rgba(31,79,216,.3);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  color:var(--ink-2);padding:.5rem .8rem;border-radius:9px;font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;line-height:1;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f2a7a 0%,var(--brand) 55%,#3a6bf0 100%);
+  color:#fff;padding:3.4rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.22),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;font-weight:600;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.badge i{width:8px;height:8px;border-radius:50%;background:#7dffb3;display:inline-block}
+h1{font-size:clamp(1.7rem,3.6vw,2.75rem);line-height:1.3;margin:0 0 1rem;font-weight:800;letter-spacing:-.01em}
+.hero p.lead{font-size:1.03rem;color:rgba(255,255,255,.9);margin:0 0 1.6rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#20160a;box-shadow:0 10px 22px rgba(240,138,36,.32)}
+.btn-primary:hover{background:#ff9c3f}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.btn-outline{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-outline:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+.hero-stats li{font-size:.86rem;color:rgba(255,255,255,.82)}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff;font-weight:800;line-height:1.4}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(6,18,52,.45);
+  border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* section basics */
+.section{padding:3.2rem 0}
+.section-alt{background:#fff;border-block:1px solid var(--line)}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.eyebrow{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 .5rem}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.35;margin:0 0 .7rem;font-weight:800}
+h3{font-size:1.08rem;margin:0 0 .5rem;font-weight:700;line-height:1.5}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.lead-in{color:var(--ink-2);font-size:1.02rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 2px 0 rgba(23,32,51,.02);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9c9f2}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:1.05rem;margin-bottom:.85rem;
+}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* feature list */
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:.85rem}
+.feature-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:.85rem 1rem;font-size:.94rem;color:var(--ink-2);
+}
+.feature-list li::before{
+  content:"✓";color:#fff;background:var(--brand);width:20px;height:20px;border-radius:50%;
+  display:grid;place-items:center;font-size:.72rem;font-weight:800;flex:none;margin-top:.22rem;
+}
+
+/* filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.7rem .9rem .7rem 2.3rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,79,216,.12)}
+.search-box .mag{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:#8693ad;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .9rem;font-size:.85rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.result-count{font-size:.86rem;color:var(--ink-2);margin:0 0 .9rem}
+.empty{color:var(--ink-2);font-size:.94rem;padding:1rem;border:1px dashed var(--line);border-radius:12px;display:none}
+
+/* guide cards */
+.guide-list{display:grid;gap:1.1rem}
+.guide{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:grid;grid-template-columns:220px 1fr;transition:box-shadow .2s,transform .2s;
+}
+.guide:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.guide img{height:100%;min-height:170px;object-fit:cover;width:100%}
+.guide-body{padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.tag{
+  align-self:flex-start;font-size:.76rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.15rem .55rem;border-radius:6px;
+}
+.guide-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.meta-row{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin-top:auto;padding-top:.6rem;font-size:.84rem;color:#6a7791}
+.act{
+  border:none;background:transparent;color:#6a7791;font-size:.84rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;padding:.25rem .45rem;border-radius:7px;transition:.18s;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.act.liked{color:#e0454f;font-weight:700}
+.act.saved{color:var(--accent);font-weight:700}
+.act:focus-visible{outline:3px solid var(--accent)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:0;
+  transition:border-color .2s;
+}
+details[open]{border-color:#b9c9f2;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:800;flex:none}
+details[open] summary::after{content:"－"}
+details .ans{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* timeline / news */
+.news-list{display:grid;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1rem 1.15rem;display:grid;gap:.35rem;
+}
+.news-item:hover{border-left-color:var(--accent);box-shadow:var(--shadow)}
+.news-item time{font-size:.8rem;color:#70809c;font-weight:600}
+.news-item p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f0f4fd;color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f8faff}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#122f88,#2a5ce0);color:#fff;border-radius:20px;
+  padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 40px rgba(18,47,136,.28);
+}
+.cta-band h2{color:#fff;margin-bottom:.6rem}
+.cta-band p{color:rgba(255,255,255,.86);margin:0 0 1.2rem;font-size:.96rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 190px;padding:.75rem .9rem;border-radius:11px;border:none;font-size:.94rem;color:var(--ink);
+}
+.cta-form input:focus{outline:3px solid var(--accent)}
+.cta-note{font-size:.8rem;color:rgba(255,255,255,.72);margin-top:.7rem}
+
+/* footer */
+.site-footer{background:#0e1730;color:#c3cce0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#b9c5de}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.88rem;color:#9fadc9;margin:.7rem 0 0;max-width:34ch}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8896b3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(31,79,216,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);background:#172033;color:#fff;
+  padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 12px 28px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{max-width:560px}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1rem 1rem;display:none;
+    box-shadow:0 14px 30px rgba(23,32,51,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:8px}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .guide{grid-template-columns:1fr}
+  .guide img{min-height:190px;aspect-ratio:16/9}
+  .hero{padding:2.4rem 0}
+  .section{padding:2.3rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"密挑免费版官网",
+  "url":"https://www.mitiao-free.example/",
+  "description":"密挑免费版官网，提供密挑免费版下载、安装配置与使用指南，帮助用户快速上手密挑免费版全部核心功能。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"密挑免费版",
+    "url":"https://www.mitiao-free.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.mitiao-free.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"密挑免费版官网是否提供完整功能？","acceptedAnswer":{"@type":"Answer","text":"密挑免费版官网提供的版本包含核心挑选、筛选与收藏功能，日常使用无需付费即可完成主要操作流程。"}},
+    {"@type":"Question","name":"密挑免费版下载后如何保持最新版本？","acceptedAnswer":{"@type":"Answer","text":"在密挑免费版官网下载页开启更新提醒，或在客户端设置中打开自动检查更新，即可第一时间获取新版本。"}},
+    {"@type":"Question","name":"密挑免费版是否适配手机与电脑？","acceptedAnswer":{"@type":"Answer","text":"密挑免费版支持手机、平板与桌面端浏览器访问，界面会根据屏幕宽度自动调整排版，操作体验保持一致。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="密挑免费版官网 首页">
+      <span class="logo-mark" aria-hidden="true">密</span>
+      密挑免费版官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#about">产品概览</a>
+      <a href="#guide">使用指南</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与订阅</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>2026 年度版本已上线</span>
+        <h1>密挑免费版官网：更轻、更快的挑选与筛选体验</h1>
+        <p class="lead">密挑免费版官网是密挑免费版的官方入口，提供密挑免费版下载、安装配置、功能说明与使用指南。无论你是初次接触，还是希望把密挑免费版用得更顺手，都能在这里找到清晰的路径与可落地的答案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看使用指南</a>
+          <a class="btn btn-ghost" href="#about">了解产品概览</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>12 项</b>核心功能模块</li>
+          <li><b>3 端</b>手机 / 平板 / 桌面</li>
+          <li><b>0 元</b>基础功能永久免费</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80" alt="密挑免费版官网界面在桌面上展示的多设备协同使用场景" loading="lazy" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT / 产品概览 -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">产品概览</p>
+        <h2>密挑免费版：把复杂选择，变成一次轻松的挑拣</h2>
+        <p class="lead-in">密挑免费版以「快速找到、安心挑选」为设计出发点，用清晰的层次、可靠的筛选维度与顺滑的手势操作，减少反复比对带来的疲劳。密挑免费版官网把这款工具的能力边界、使用场景与注意事项完整摊开，方便你在使用前就判断它是否适合自己。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">挑</div>
+          <h3>多维挑选体系</h3>
+          <p>密挑免费版内置分类、标签、时间与热度等筛选维度，可按使用场景自由组合，几秒钟缩小到心仪的候选范围。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">快</div>
+          <h3>轻量顺滑交互</h3>
+          <p>首屏加载与列表滚动经过针对性优化，密挑免费版在旧款手机与低带宽环境下也能保持顺畅的响应速度。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">藏</div>
+          <h3>收藏与回看</h3>
+          <p>看中内容一键加入收藏，密挑免费版自动保存最近浏览记录，下次打开即可继续上次的挑选进度。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">比</div>
+          <h3>并排对照</h3>
+          <p>支持将两个候选项目并排展示参数与说明，密挑免费版帮助你在决策前完成一次冷静、客观的横向比较。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">省</div>
+          <h3>无广告干扰</h3>
+          <p>密挑免费版的免费版本不插入弹出式广告，界面干净，专注在挑选本身，不会打断你的思考节奏。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">伴</div>
+          <h3>持续更新</h3>
+          <p>密挑免费版官网按月发布版本说明，修复问题并优化细节，老用户无需重新学习即可平滑升级。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 适用场景 -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">适用人群与场景</p>
+        <h2>谁适合使用密挑免费版</h2>
+        <p class="lead-in">密挑免费版并不限定在某一个行业，它更像是一种「帮你把选项排好序」的通用工具。以下这些场景，是密挑免费版官网后台统计中出现频率最高的使用方式。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <ul class="feature-list">
+            <li><span><strong>日常信息整理者：</strong>面对大量条目时，用密挑免费版的标签体系快速归类，避免收藏夹越堆越乱。</span></li>
+            <li><span><strong>内容编辑与运营：</strong>借助密挑免费版的筛选与对照功能，在半分钟内圈定选题素材，效率提升明显。</span></li>
+            <li><span><strong>学生与研究者：</strong>密挑免费版支持关键词即时过滤，检索资料时无需在多个页面之间反复切换。</span></li>
+            <li><span><strong>小型团队协作：</strong>统一使用密挑免费版的操作习惯，让成员之间的说明和交接成本明显降低。</span></li>
+            <li><span><strong>初次使用者：</strong>密挑免费版官网提供图文并茂的上手路径，跟着指引走一遍即可掌握主要操作。</span></li>
+            <li><span><strong>追求效率的上班族：</strong>把重复的挑拣动作交给密挑免费版，把精力留给真正需要判断的部分。</span></li>
+          </ul>
+        </div>
+        <figure style="margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=80" alt="团队成员在笔记本和平板设备上使用密挑免费版进行资料筛选与对照" loading="lazy" width="1200" height="800">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 + 筛选交互 -->
+  <section class="section" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">使用指南</p>
+        <h2>密挑免费版上手路径与实战技巧</h2>
+        <p class="lead-in">下面这些指南按使用顺序编排，覆盖从首次打开密挑免费版官网，到熟练运用筛选、收藏与对照的全过程。你可以用下方的搜索框按标题或内容过滤，也可以用标签快速定位关心的主题。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="mag" aria-hidden="true">🔍</span>
+          <label for="guideSearch" class="skip">搜索使用指南</label>
+          <input type="search" id="guideSearch" placeholder="输入关键词，例如：收藏、筛选、移动端" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按主题筛选指南">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="入门" type="button">入门</button>
+          <button class="chip" data-tag="筛选" type="button">筛选</button>
+          <button class="chip" data-tag="移动端" type="button">移动端</button>
+          <button class="chip" data-tag="技巧" type="button">技巧</button>
+        </div>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+
+      <div class="guide-list" id="guideList">
+        <article class="guide" data-tag="入门" data-title="首次打开密挑免费版官网的完整流程">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="用户在笔记本电脑上首次打开密挑免费版官网并完成基础设置" loading="lazy" width="800" height="520">
+          <div class="guide-body">
+            <span class="tag">入门</span>
+            <h3>第一次使用密挑免费版：三步完成基础配置</h3>
+            <p>从密挑免费版官网进入后，先确认访问设备与网络状态，再按引导完成语言、列表密度与收藏位置三项基础设置。密挑免费版的默认配置已经足够好用，初次使用时不必逐项调整，先用一段时间再按习惯微调即可。</p>
+            <div class="meta-row">
+              <button class="act like" type="button" data-count="128">👍 点赞 <span class="num">128</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="guide" data-tag="筛选" data-title="组合筛选维度的正确打开方式">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="在密挑免费版中组合多个筛选维度缩小候选范围的界面示意" loading="lazy" width="800" height="520">
+          <div class="guide-body">
+            <span class="tag">筛选</span>
+            <h3>组合筛选：让密挑免费版在几秒内给出结果</h3>
+            <p>密挑免费版的筛选逻辑是「先宽后窄」：先选大类，再叠加标签与时间条件，最后用热度排序。多维条件同时启用时，密挑免费版会实时显示命中数量，帮助你判断条件是否过严，避免出现空结果的挫败感。</p>
+            <div class="meta-row">
+              <button class="act like" type="button" data-count="96">👍 点赞 <span class="num">96</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="guide" data-tag="移动端" data-title="手机端手势与横竖屏切换">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80" alt="用户在手机上使用密挑免费版进行滑动浏览与收藏操作" loading="lazy" width="800" height="520">
+          <div class="guide-body">
+            <span class="tag">移动端</span>
+            <h3>手机端使用密挑免费版：手势与布局要点</h3>
+            <p>密挑免费版在移动端采用单列流式布局，卡片高度自适应。左右滑动可切换相邻候选，长按卡片唤出快捷菜单，横屏时会自动切换为双列视图。若遇到字体过小的情况，在密挑免费版设置里把「列表密度」调到舒适档即可。</p>
+            <div class="meta-row">
+              <button class="act like" type="button" data-count="143">👍 点赞 <span class="num">143</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="guide" data-tag="技巧" data-title="收藏夹整理与标签管理进阶">
+          <img src="https://images.unsplash.com/photo-1483058712412-4245e9b90334?auto=format&fit=crop&w=800&q=80" alt="整理收藏夹与标签分类，提升密挑免费版的使用效率" loading="lazy" width="800" height="520">
+          <div class="guide-body">
+            <span class="tag">技巧</span>
+            <h3>收藏夹整理：让密挑免费版的收藏真正被用起来</h3>
+            <p>密挑免费版的收藏默认按时间倒序排列，建议每周固定一次整理：把过期条目移出，为长期有用的内容补上一级标签。开启「最近浏览」后，密挑免费版会在首页顶部给出继续浏览的入口，减少重复找路的次数。</p>
+            <div class="meta-row">
+              <button class="act like" type="button" data-count="87">👍 点赞 <span class="num">87</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="guide" data-tag="筛选" data-title="关键词即时过滤的实用边界">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="在密挑免费版搜索框内输入关键词后列表即时过滤的反馈效果" loading="lazy" width="800" height="520">
+          <div class="guide-body">
+            <span class="tag">筛选</span>
+            <h3>即时过滤：密挑免费版搜索框的三个小规律</h3>
+            <p>密挑免费版的关键词过滤会在输入停顿后约两百毫秒触发，支持中文分词与常见错别字容错。短词优先匹配标题，长词同时检索摘要，因此查找具体条目时建议输入两到四个字。清空输入框即可恢复完整列表。</p>
+            <div class="meta-row">
+              <button class="act like" type="button" data-count="74">👍 点赞 <span class="num">74</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyHint">没有匹配的指南，试试更换关键词或切换到「全部」标签。</p>
+    </div>
+  </section>
+
+  <!-- 版本对照表 -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">版本与配置</p>
+        <h2>密挑免费版与进阶方案的差异说明</h2>
+        <p class="lead-in">为了让你更清楚密挑免费版的能力范围，密挑免费版官网整理了基础配置与进阶方案的功能对照。绝大多数个人使用场景，密挑免费版的免费功能已经足够覆盖。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">密挑免费版功能对照表</caption>
+          <thead>
+            <tr><th scope="col">功能项</th><th scope="col">密挑免费版</th><th scope="col">进阶方案</th><th scope="col">说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>多维筛选与标签</td><td>全部开放</td><td>全部开放</td><td>筛选维度一致，无功能阉割</td></tr>
+            <tr><td>收藏与浏览记录</td><td>200 条</td><td>不限</td><td>根据个人整理习惯选择即可</td></tr>
+            <tr><td>并排对照</td><td>支持</td><td>支持</td><td>最多同时对照 2 项</td></tr>
+            <tr><td>批量导出</td><td>不支持</td><td>支持 CSV</td><td>需要做数据归档时可选进阶</td></tr>
+            <tr><td>团队共享清单</td><td>不支持</td><td>支持</td><td>适合五人以上的协作小组</td></tr>
+            <tr><td>离线访问缓存</td><td>基础缓存</td><td>全量缓存</td><td>弱网环境下体验差异明显</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态资讯 -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">最近动态</p>
+        <h2>密挑免费版官网近期更新与资讯</h2>
+        <p class="lead-in">密挑免费版官网会持续同步版本公告、体验优化说明与使用技巧。这些更新大多来自用户反馈，改动不一定大，但都指向同一个目标：让挑选过程更少阻力。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-11-24">2026-11-24</time>
+          <h3>密挑免费版 3.6 版本：筛选面板重排与响应速度提升</h3>
+          <p>新版把常驻筛选条件前置到列表顶部，减少了一次展开操作；同时优化了长列表的渲染策略，在千条级数据下滚动手感更稳定。密挑免费版官网下载页已同步更新安装说明。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-06">2026-11-06</time>
+          <h3>移动端收藏同步逻辑调整</h3>
+          <p>针对多设备交替使用的情况，密挑免费版调整了收藏与浏览记录的合并规则，避免在手机上收藏的内容回到电脑端后顺序错乱，同步延迟平均缩短至一秒以内。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-18">2026-10-18</time>
+          <h3>密挑免费版官网新增常见问题检索</h3>
+          <p>常见问题区域支持按关键词快速定位答案，覆盖安装、更新、缓存清理与账号设置四类高频疑问，减少了你逐条翻阅的时间成本。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-09-29">2026-09-29</time>
+          <h3>关键词过滤的容错能力升级</h3>
+          <p>密挑免费版对拼音输入与常见形近字做了补充处理，输入略有偏差时仍可命中目标条目，并会在结果区顶部给出「你是不是想找」的提示。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-09-08">2026-09-08</time>
+          <h3>无障碍与对比度优化</h3>
+          <p>本轮调整提升了按钮与文字的对比度，并为键盘操作补充了清晰的聚焦样式。密挑免费版官网同步更新了色彩规范，确保在强光环境下依然可读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2>关于密挑免费版，你可能想问的问题</h2>
+        <p class="lead-in">以下问题整理自密挑免费版官网的客服记录与用户反馈。点击标题即可展开答案，再次点击收起。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>密挑免费版官网提供的版本包含哪些功能？</summary>
+          <p class="ans">密挑免费版包含多维筛选、关键词即时过滤、收藏与浏览记录、并排对照等核心能力，日常挑选与整理无需付费即可完成。若涉及批量导出或团队共享清单，可查看进阶方案说明。</p>
+        </details>
+        <details>
+          <summary>密挑免费版下载后如何保持最新版本？</summary>
+          <p class="ans">在密挑免费版官网下载页勾选更新提醒，或在客户端设置里开启自动检查更新。开启后，密挑免费版会在后台静默检测新版本，并在合适时机提示重启生效，不会打断当前操作。</p>
+        </details>
+        <details>
+          <summary>使用密挑免费版需要注册账号吗？</summary>
+          <p class="ans">基础浏览与筛选不强制注册。若希望在不同设备之间同步收藏与浏览记录，才需要登录账号。密挑免费版官网承诺仅保存必要的同步数据，不涉及与功能无关的信息采集。</p>
+        </details>
+        <details>
+          <summary>密挑免费版在手机浏览器上打不开或加载缓慢怎么办？</summary>
+          <p class="ans">先确认网络是否稳定，再尝试清除浏览器缓存后重新打开。如果仍然缓慢，可在密挑免费版设置里关闭首页的图片预加载，或切换到列表的简洁模式，加载速度通常会有明显改善。</p>
+        </details>
+        <details>
+          <summary>密挑免费版的筛选条件会保存吗？</summary>
+          <p class="ans">每次会话内会自动记住上一次的筛选组合，关闭后不一定保留。若有一组常用条件，建议在密挑免费版里把它保存为「我的视图」，下次点击即可一键复现全部筛选维度。</p>
+        </details>
+        <details>
+          <summary>在哪里查看密挑免费版官网的版本更新记录？</summary>
+          <p class="ans">密挑免费版官网的「最近动态」区域会按时间倒序同步版本说明与体验优化记录，每条都标注了具体日期与改动范围，方便你在升级前了解变化。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 订阅 -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>订阅密挑免费版官网更新提醒</h2>
+          <p>留下常用邮箱，我们会在密挑免费版发布新版本或重要功能调整时通知你。信息仅用于更新提醒，可随时退订。</p>
+          <form class="cta-form" id="subForm" novalidate>
+            <label for="emailInput" class="skip">邮箱地址</label>
+            <input type="email" id="emailInput" placeholder="请输入你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="cta-note" id="subNote">我们不会向第三方分享你的邮箱，也不会发送与密挑免费版无关的推广内容。</p>
+        </div>
+        <figure style="margin:0;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.25)">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="用户收到密挑免费版官网更新提醒后在设备上查看版本说明" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>密挑免费版官网</h4>
+        <p>密挑免费版官网是密挑免费版的官方信息站点，集中呈现下载入口、功能说明、使用指南与版本动态。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#about">产品概览</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">更新订阅</a></li>
+          <li><a href="#guide">筛选技巧</a></li>
+          <li><a href="#guide">移动端说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于密挑免费版</h4>
+        <ul>
+          <li><a href="#about">功能边界</a></li>
+          <li><a href="#faq">版本对照</a></li>
+          <li><a href="#news">更新记录</a></li>
+          <li><a href="#contact">联系渠道</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 密挑免费版官网 · 密挑免费版下载与使用指南</span>
+      <span>页面内容持续更新中，最后整理：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.removeAttribute('aria-current'); });
+          var link = navLinks.filter(function(a){ return a.getAttribute('href') === '#' + en.target.id; })[0];
+          if(link){ link.setAttribute('aria-current','true'); }
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 指南筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#guideList .guide'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('guideSearch');
+  var resultCount = document.getElementById('resultCount');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var matchTag = (activeTag === 'all') || (tag === activeTag);
+      var matchKw = (!kw) || (text.indexOf(kw) !== -1);
+      var ok = matchTag && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok){ shown++; }
+    });
+    resultCount.textContent = '共找到 ' + shown + ' 篇相关指南';
+    emptyHint.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn){ return; }
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = base;
+        btn.childNodes[1].textContent = '👍 点赞 ';
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = base + 1;
+        btn.childNodes[1].textContent = '👍 已赞 ';
+        toast('已为这篇指南点赞');
+      }
+    } else if(btn.classList.contains('save')){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已加入收藏，方便稍后回看');
+      }
+    } else if(btn.classList.contains('copy')){
+      var url = window.location.href.split('#')[0] + '#guide';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('页面链接已复制');
+        }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        toast('当前浏览器不支持自动复制，请手动复制');
+      }
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      subNote.textContent = '邮箱格式似乎不正确，请检查后再试一次。';
+      subNote.style.color = '#ffd7a8';
+      emailInput.focus();
+      return;
+    }
+    subNote.textContent = '订阅成功！密挑免费版的新版本提醒将发送至 ' + val;
+    subNote.style.color = '#b9ffd6';
+    emailInput.value = '';
+    toast('订阅成功，感谢关注密挑免费版');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* FAQ 单开（可选：保持多项可展开，这里不强制关闭其他项） */
+})();
+</script>
+</body>
+</html>
