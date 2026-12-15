@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小舞大雷晃动跳舞_舞蹈视频剪辑教学_舞者小舞大雷个人主页</title>
+<meta name="description" content="小舞大雷晃动跳舞作品合集与创作主页：节奏律动、动作拆解、片段剪辑与演出日程，跟随舞者小舞大雷感受晃动舞步的现场魅力。">
+<meta name="keywords" content="小舞大雷晃动跳舞,晃动跳舞,舞蹈教学,节奏律动,舞者主页">
+<meta name="author" content="小舞大雷">
+<meta property="og:title" content="小舞大雷晃动跳舞｜舞者主页">
+<meta property="og:description" content="小舞大雷晃动跳舞作品合集、动作拆解与演出信息。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4b2f7a;
+  --brand-2:#7a4fd0;
+  --accent:#ff6b6b;
+  --accent-2:#ffa94d;
+  --ink:#1f1b2e;
+  --ink-2:#4a4458;
+  --muted:#6f6880;
+  --line:#e5e1ef;
+  --bg:#f7f5fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(75,47,122,.12);
+  --radius:16px;
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:#d9cbff;color:#2a164f}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;
+  color:var(--brand);
+  white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  box-shadow:0 0 0 4px rgba(122,79,208,.16);
+}
+.nav-toggle{
+  margin-left:auto;
+  display:none;
+  border:1px solid var(--line);
+  background:#fff;color:var(--ink);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;
+}
+.site-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-2);transition:.2s;
+}
+.site-nav a:hover{background:#efe9fb;color:var(--brand)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 520px at 78% -10%,rgba(255,107,107,.20),transparent 62%),
+    radial-gradient(900px 500px at 8% 0%,rgba(122,79,208,.24),transparent 60%),
+    linear-gradient(180deg,#fdfcff,#f2eefc);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:.82rem;color:var(--brand);
+  background:#fff;border:1px solid #ded5f6;
+  padding:.3rem .75rem;border-radius:999px;
+  box-shadow:0 4px 14px rgba(75,47,122,.08);
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.6vw,3rem);
+  line-height:1.28;margin:.9rem 0 .7rem;
+  letter-spacing:.5px;
+}
+.hero h1 span{
+  background:linear-gradient(90deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{
+  color:var(--ink-2);font-size:clamp(.96rem,1.6vw,1.06rem);
+  margin:0 0 1.3rem;max-width:46ch;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border:none;border-radius:12px;padding:.72rem 1.25rem;
+  font-size:.95rem;font-weight:600;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;box-shadow:0 10px 24px rgba(75,47,122,.28);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(75,47,122,.34)}
+.btn-ghost{
+  background:#fff;color:var(--brand);border:1px solid #dcd3f4;
+}
+.btn-ghost:hover{background:#f3eeff;transform:translateY(-2px)}
+.stats{display:flex;gap:clamp(1rem,3vw,2.2rem);flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.stats li{min-width:88px}
+.stats b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stats span{font-size:.82rem;color:var(--muted)}
+.hero-art{position:relative}
+.hero-art figure{
+  margin:0;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow);border:6px solid #fff;
+  transform:rotate(1.2deg);transition:transform .35s;
+}
+.hero-art figure:hover{transform:rotate(0deg) scale(1.01)}
+.floating-tag{
+  position:absolute;background:#fff;border-radius:14px;
+  padding:.55rem .85rem;font-size:.82rem;color:var(--ink-2);
+  box-shadow:0 12px 26px rgba(31,27,46,.14);
+  border:1px solid var(--line);
+  animation:float 5s ease-in-out infinite;
+}
+.floating-tag.t1{right:-6px;bottom:16%}
+.floating-tag.t2{left:-10px;top:12%;animation-delay:1.6s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* Sections */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand-2);text-transform:uppercase;margin:0 0 .4rem;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,3.1vw,1.95rem);margin:0 0 .6rem;line-height:1.35;
+}
+.section-head p{margin:0;color:var(--ink-2);font-size:.97rem}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3.5vw,2.6rem);align-items:start}
+.about-grid p{color:var(--ink-2);margin:0 0 1rem}
+.quote{
+  background:#fff;border-left:5px solid var(--accent);
+  border-radius:0 14px 14px 0;padding:1rem 1.2rem;
+  box-shadow:0 8px 22px rgba(31,27,46,.07);color:var(--ink);
+  font-weight:600;
+}
+.about-media img{border-radius:18px;box-shadow:var(--shadow)}
+.about-media figcaption{font-size:.82rem;color:var(--muted);margin-top:.6rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0;padding:0;list-style:none}
+.tag-row li{
+  font-size:.8rem;padding:.28rem .7rem;border-radius:999px;
+  background:#efe9fb;color:var(--brand);border:1px solid #e0d6f7;
+}
+
+/* Filter + search */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.4rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.45rem .7rem;flex:1 1 240px;min-width:200px;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;width:100%;
+  font-size:.95rem;color:var(--ink);
+}
+.search-box svg{flex:none;color:var(--muted)}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.36rem .85rem;font-size:.86rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{width:100%;font-size:.82rem;color:var(--muted);margin:0}
+
+/* Cards */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));
+  gap:1.1rem;
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d8ccf7}
+.card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#efe9fb}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(75,47,122,.88);
+  color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{font-size:1.02rem;margin:0;line-height:1.45}
+.card p{margin:0;font-size:.88rem;color:var(--muted);flex:1}
+.card-foot{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-top:.2rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.32rem .6rem;font-size:.8rem;display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#f7f3ff}
+.act.liked{background:#fff0f0;border-color:#ffc9c9;color:#d64545}
+.act.saved{background:#fff7e8;border-color:#ffddb0;color:#b8720c}
+.meta{font-size:.78rem;color:var(--muted);margin-left:auto}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.2rem 1.15rem;position:relative;transition:.25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:.82rem;font-weight:800;color:var(--brand-2);
+  display:inline-block;background:#f1ebfd;border-radius:8px;padding:.15rem .5rem;margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin:0 0 .45rem}
+.step p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* Show band */
+.band{
+  background:linear-gradient(135deg,#2b1e46,#4b2f7a 55%,#7a4fd0);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.4rem);
+  align-items:center;box-shadow:0 20px 44px rgba(43,30,70,.28);
+}
+.band h2{font-size:clamp(1.3rem,3vw,1.85rem);margin:0 0 .7rem}
+.band p{color:#e6ddf8;margin:0 0 1.1rem;font-size:.95rem}
+.band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.band .btn-ghost:hover{background:rgba(255,255,255,.22)}
+.band .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.band-side{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:16px;padding:1.1rem 1.2rem;
+}
+.band-side dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.5rem .9rem;font-size:.88rem}
+.band-side dt{color:#c9b8ef}
+.band-side dd{margin:0;color:#fff;font-weight:600}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:840px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.2rem .95rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:#d6c8f6;box-shadow:0 8px 22px rgba(75,47,122,.08)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:600;font-size:.97rem;
+  display:flex;align-items:center;gap:.6rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";width:22px;height:22px;flex:none;border-radius:7px;
+  background:#f1ebfd;color:var(--brand);display:grid;place-items:center;
+  font-weight:800;transition:.2s;
+}
+.faq details[open] summary::before{content:"–";background:var(--brand);color:#fff}
+.faq details p{margin:0 0 .9rem;font-size:.9rem;color:var(--ink-2)}
+
+/* Comments */
+.comment-list{display:grid;gap:.9rem;margin:0 0 1.2rem;padding:0;list-style:none}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.05rem;display:flex;gap:.8rem;
+}
+.avatar{
+  width:40px;height:40px;flex:none;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.comment b{font-size:.9rem}
+.comment time{font-size:.76rem;color:var(--muted);margin-left:.5rem}
+.comment p{margin:.3rem 0 0;font-size:.88rem;color:var(--ink-2)}
+.comment-more{display:none}
+.comment-more.show{display:flex}
+.switch-btn{
+  border:1px dashed #d6c8f6;background:#fff;color:var(--brand);
+  border-radius:11px;padding:.55rem 1rem;font-size:.88rem;font-weight:600;
+}
+.switch-btn:hover{background:#f5f0ff}
+
+/* Toast + top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1f1b2e;color:#fff;padding:.7rem 1.1rem;border-radius:12px;
+  font-size:.88rem;box-shadow:0 14px 32px rgba(31,27,46,.32);
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(75,47,122,.34);
+  opacity:0;transform:translateY(14px);pointer-events:none;transition:.28s;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* Footer */
+.site-footer{
+  background:#221a36;color:#cbc2e0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p{margin:0 0 .8rem;font-size:.88rem;line-height:1.8}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.site-footer a{font-size:.88rem;color:#cbc2e0;transition:.2s}
+.site-footer a:hover{color:#fff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.8rem;color:#9c92b8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-art{order:-1}
+  .band{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(31,27,46,.12);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .site-nav.open{max-height:420px}
+  .site-nav ul{flex-direction:column;padding:.5rem .8rem 1rem;gap:.2rem}
+  .site-nav a{padding:.65rem .8rem}
+  .header-inner{gap:.6rem}
+  .floating-tag{display:none}
+  .footer-grid{grid-template-columns:1fr}
+  .stats b{font-size:1.15rem}
+  .comment{padding:.8rem}
+}
+@media (max-width:420px){
+  body{font-size:.96rem}
+  .btn{padding:.65rem 1rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>小舞大雷晃动跳舞</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#about">舞者档案</a></li>
+        <li><a href="#works">作品筛选</a></li>
+        <li><a href="#method">动作拆解</a></li>
+        <li><a href="#show">演出日程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">观众留言</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">原创律动舞蹈 · 每周三期更新</span>
+        <h1>小舞大雷的<span>晃动跳舞</span>：把节奏踩进身体，把现场点亮</h1>
+        <p class="lead">这里是舞者小舞大雷的个人作品主页。从随手拍的律动片段，到完整舞台编排，她的晃动跳舞强调重心稳定、节奏清晰与肩胯的弹性衔接，让每一个八拍都落得干净利落。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品合集</a>
+          <a class="btn btn-ghost" href="#method">先看动作拆解</a>
+        </div>
+        <ul class="stats">
+          <li><b>186</b><span>支原创片段</span></li>
+          <li><b>42</b><span>期动作拆解</span></li>
+          <li><b>27</b><span>座城市巡演</span></li>
+        </ul>
+      </div>
+      <div class="hero-art">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519315901367-f34ff9154487?auto=format&fit=crop&w=900&q=80" alt="舞者小舞大雷在灯光下完成晃动跳舞的节奏律动瞬间" loading="lazy" width="900" height="600">
+        </figure>
+        <div class="floating-tag t1">今日节拍 · 96 BPM</div>
+        <div class="floating-tag t2">重心稳定 · 肩胯弹性</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Dancer Profile</p>
+        <h2 id="about-title">舞者档案：小舞大雷的晃动跳舞是怎么长出来的</h2>
+        <p>从街角的即兴踩点，到镜头前反复校正的成片，小舞大雷把「晃动」做成了一种可以学习、可以复刻的身体语言。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>小舞大雷的名字来自她标志性的发力方式——幅度大、落点重。她的晃动跳舞不追求夸张的腾空，而是把注意力放在胸口以下的驱动上：膝盖微屈锁住重心，胯部带动腰部产生柔韧的摆幅，肩线保持平稳，让动作看起来像被节奏轻轻推开。</p>
+          <p>她最早在练习室里对着节拍器练单点，一个八拍重复两百遍，只为了让落点踩在同一条线上。后来这种方式被固定成训练流程：先听鼓点，再拆动作，最后合音乐。她常说，晃动跳舞好看的关键不在幅度，而在「什么时候停」。</p>
+          <div class="quote">「先把重心站稳，晃动才会有根。踩准鼓点，观众才会跟着你呼吸。」—— 小舞大雷</div>
+          <ul class="tag-row">
+            <li>节奏律动</li>
+            <li>重心控制</li>
+            <li>肩胯弹性</li>
+            <li>片段剪辑</li>
+            <li>现场编排</li>
+          </ul>
+        </div>
+        <figure class="about-media">
+          <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=900&q=80" alt="小舞大雷在排练室镜前练习晃动跳舞的重心与肩胯衔接" loading="lazy" width="900" height="600">
+          <figcaption>排练室镜前校正：把每个八拍的重心落点拍到一致。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Works &amp; Filter</p>
+        <h2 id="works-title">作品合集：按类型和节拍筛选晃动跳舞片段</h2>
+        <p>输入关键词或点击标签，快速找到适合自己练习节奏的片段。每一支作品都标注了 BPM、难度与训练重点。</p>
+      </div>
+
+      <div class="tools">
+        <label class="search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg>
+          <input id="searchInput" type="search" placeholder="搜索作品、动作要点或节拍" aria-label="搜索晃动跳舞作品">
+        </label>
+        <div class="filter-chips" role="group" aria-label="按类型筛选作品">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="律动" aria-pressed="false">律动</button>
+          <button class="chip" data-filter="拆解" aria-pressed="false">拆解</button>
+          <button class="chip" data-filter="舞台" aria-pressed="false">舞台</button>
+          <button class="chip" data-filter="对拍" aria-pressed="false">对拍</button>
+        </div>
+        <p class="result-hint" id="resultHint" aria-live="polite">共 6 支作品，可继续输入关键词缩小范围。</p>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-type="律动" data-keywords="晃动跳舞 律动 肩胯 弹性 入门 96bpm">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=600&q=80" alt="小舞大雷晃动跳舞入门律动训练的连续动作画面" loading="lazy" width="600" height="375">
+            <span class="tag">律动</span>
+          </div>
+          <div class="card-body">
+            <h3>入门律动 · 96BPM 肩胯弹性初练</h3>
+            <p>三个八拍的基础晃动，重点是膝微屈锁重心、胯带腰摆、肩线不晃，适合第一次接触晃动跳舞的练习者。</p>
+            <div class="card-foot">
+              <button class="act" data-like>👍 <span>128</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <span class="meta">3 分 20 秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="拆解" data-keywords="晃动跳舞 拆解 重心 训练 慢速 节拍">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=600&q=80" alt="排练室中舞者小舞大雷示范晃动跳舞重心落点的慢速拆解" loading="lazy" width="600" height="375">
+            <span class="tag">拆解</span>
+          </div>
+          <div class="card-body">
+            <h3>慢速拆解 · 重心落点的四种修正</h3>
+            <p>把一整段晃动切成四个落点，逐个比对脚尖、膝盖与骨盆的位置，解决「踩不准」和「晃过头」两个常见问题。</p>
+            <div class="card-foot">
+              <button class="act" data-like>👍 <span>92</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <span class="meta">5 分 05 秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="舞台" data-keywords="晃动跳舞 舞台 现场 编排 灯光 巡演">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=80" alt="舞台灯光下小舞大雷完成晃动跳舞现场编排片段" loading="lazy" width="600" height="375">
+            <span class="tag">舞台</span>
+          </div>
+          <div class="card-body">
+            <h3>舞台现场 · 灯光下的六人队形</h3>
+            <p>现场版晃动跳舞把重心锁在第二拍与第四拍，队形在斜线与横排之间切换，让画面随鼓点一起呼吸。</p>
+            <div class="card-foot">
+              <button class="act" data-like>👍 <span>167</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <span class="meta">4 分 12 秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="对拍" data-keywords="晃动跳舞 对拍 鼓点 节拍 卡点 练习">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80" alt="小舞大雷对着鼓点进行晃动跳舞卡点对拍训练" loading="lazy" width="600" height="375">
+            <span class="tag">对拍</span>
+          </div>
+          <div class="card-body">
+            <h3>对拍训练 · 鼓点卡点的一镜到底</h3>
+            <p>不开剪辑、不加速，一镜到底完成十六个八拍，检验晃动跳舞的落点是否稳定，适合中期练习者跟练。</p>
+            <div class="card-foot">
+              <button class="act" data-like>👍 <span>74</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <span class="meta">3 分 48 秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="律动" data-keywords="晃动跳舞 律动 双人 配合 慢板 呼吸">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?auto=format&fit=crop&w=600&q=80" alt="两位舞者在户外慢板音乐中合作完成晃动跳舞律动" loading="lazy" width="600" height="375">
+            <span class="tag">律动</span>
+          </div>
+          <div class="card-body">
+            <h3>慢板律动 · 双人呼吸同步</h3>
+            <p>把节拍放慢到 76BPM，两人共用一条重心线，晃动跳舞的幅度控制在一肩宽内，突出呼吸与停顿。</p>
+            <div class="card-foot">
+              <button class="act" data-like>👍 <span>110</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <span class="meta">2 分 56 秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="拆解" data-keywords="晃动跳舞 拆解 剪辑 片段 运镜 镜头">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=600&q=80" alt="后期剪辑台中查看小舞大雷晃动跳舞片段的节奏轨与镜头" loading="lazy" width="600" height="375">
+            <span class="tag">拆解</span>
+          </div>
+          <div class="card-body">
+            <h3>剪辑拆解 · 一个镜头讲清一个八拍</h3>
+            <p>用时间轴对照方式展示运镜与节奏的关系：镜头推进跟随晃动幅度，切点落在弱拍，画面更有弹性。</p>
+            <div class="card-foot">
+              <button class="act" data-like>👍 <span>86</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <span class="meta">6 分 10 秒</span>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有找到匹配的晃动跳舞作品，换个关键词或点击「全部」重新查看。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="method-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Training Flow</p>
+        <h2 id="method-title">动作拆解：把一段晃动跳舞练成肌肉记忆的四步</h2>
+        <p>小舞大雷的训练方法并不复杂，但每一步都有明确的检查标准。照着顺序练，晃动会更容易落在拍子上。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>听鼓点，标出落点</h3>
+          <p>先关掉画面只听音乐，用手在膝盖上打拍子，确认重音出现在哪一拍。落点没找到之前，不要急着动身体。</p>
+        </article>
+        <article class="step">
+          <h3>站桩锁重心</h3>
+          <p>双脚与肩同宽，膝盖微屈，骨盆保持中立。晃动跳舞的所有摆幅都从这条稳定的重心线长出来，而不是靠膝盖乱抖。</p>
+        </article>
+        <article class="step">
+          <h3>拆分肩胯发力</h3>
+          <p>先单练胯部左右摆，再单练肩线回落，最后把两者错开半拍叠在一起，动作的层次感就出现了。</p>
+        </article>
+        <article class="step">
+          <h3>合乐录屏复盘</h3>
+          <p>用慢速合乐，把手机架在正前方和侧面各录一次，回看时只看重心和落点两项，其余问题暂时忽略。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="show" aria-labelledby="show-title">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="show-title">现场演出与工作坊：把晃动跳舞带回舞台</h2>
+          <p>2026 年冬季巡演已经排定六座城市。每场演出后设有一小时工作坊，现场拆解当天最有代表性的两个八拍，参与者可以带上自己的练习片段请小舞大雷点评。</p>
+          <div class="hero-actions" style="margin-bottom:0">
+            <button class="btn btn-primary" id="shareBtn">分享演出信息</button>
+            <a class="btn btn-ghost" href="#talk">先去留言提问</a>
+          </div>
+        </div>
+        <div class="band-side">
+          <dl>
+            <dt>巡演城市</dt><dd>成都 / 杭州 / 西安 / 广州 / 青岛 / 沈阳</dd>
+            <dt>单场时长</dt><dd>约 75 分钟（含工作坊）</dd>
+            <dt>适合人群</dt><dd>零基础至进阶练习者</dd>
+            <dt>近期加场</dt><dd>2026 年 12 月 20 日 · 成都</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">常见问题：关于晃动跳舞练习的集中解答</h2>
+        <p>以下是观众和工作坊学员问得最多的几个问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>完全没有舞蹈基础，能练小舞大雷的晃动跳舞吗？</summary>
+          <p>可以。晃动跳舞的门槛主要在节奏感和重心控制，而不是柔韧或力量。建议从 96BPM 以下的片段开始，把「膝盖微屈、肩线不晃」这两个要求做到位，再逐步加幅度。</p>
+        </details>
+        <details>
+          <summary>练习时需要多大的空间？</summary>
+          <p>一肩宽以外的活动范围即可。晃动跳舞的位移很小，主要靠重心在原地转移，所以两平方米左右的地面就能完成大部分拆解动作，注意地板不要过滑。</p>
+        </details>
+        <details>
+          <summary>怎么判断自己的落点是否踩准了？</summary>
+          <p>用手机在正前方录一段，回放时把音量调大，观察身体到达最低点的那一瞬是否与鼓点重合。也可以用侧面机位检查膝盖是否出现多余抖动。</p>
+        </details>
+        <details>
+          <summary>作品合集里的片段可以直接用于二次创作吗？</summary>
+          <p>欢迎在标注来源的前提下用于练习记录与分享。商业用途请通过页脚的联系邮箱沟通，小舞大雷会提供可用的高清素材与授权说明。</p>
+        </details>
+        <details>
+          <summary>工作坊需要提前准备什么？</summary>
+          <p>穿抓地性好的运动鞋、带一条毛巾即可。建议提前把想练习的片段下载到手机里，现场会用到慢速播放和逐帧对照。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" aria-labelledby="talk-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Community</p>
+        <h2 id="talk-title">观众留言：练习晃动跳舞的那些瞬间</h2>
+        <p>来自作品评论区与工作坊现场的记录，按时间倒序展示。</p>
+      </div>
+      <ul class="comment-list" id="commentList">
+        <li class="comment">
+          <span class="avatar" aria-hidden="true">林</span>
+          <div>
+            <b>林一舟</b><time datetime="2026-12-01">2026-12-01</time>
+            <p>跟着 96BPM 那支练了两周，最先改掉的毛病是膝盖乱抖。重心锁住以后，晃动跳舞的动作看起来稳了很多。</p>
+          </div>
+        </li>
+        <li class="comment">
+          <span class="avatar" aria-hidden="true">陈</span>
+          <div>
+            <b>陈知遥</b><time datetime="2026-11-27">2026-11-27</time>
+            <p>一镜到底的对拍训练太实用了，没有剪辑以后才发现自己的落点在中段会漂。拆解视频里讲的错半拍叠肩胯，跟着做就能出层次。</p>
+          </div>
+        </li>
+        <li class="comment comment-more">
+          <span class="avatar" aria-hidden="true">周</span>
+          <div>
+            <b>周沛霖</b><time datetime="2026-11-21">2026-11-21</time>
+            <p>成都场工作坊结束后当场录了一段，小舞大雷指着屏幕说我的骨盆在中立位偏前。回家按她说的调整，第二天肩膀就不酸了。</p>
+          </div>
+        </li>
+        <li class="comment comment-more">
+          <span class="avatar" aria-hidden="true">苏</span>
+          <div>
+            <b>苏允</b><time datetime="2026-11-15">2026-11-15</time>
+            <p>很喜欢剪辑拆解那一期。原来运镜推进的节奏要和晃动幅度同步，切点落在弱拍上，整段画面才不显得生硬。</p>
+          </div>
+        </li>
+        <li class="comment comment-more">
+          <span class="avatar" aria-hidden="true">何</span>
+          <div>
+            <b>何嘉木</b><time datetime="2026-11-09">2026-11-09</time>
+            <p>作为镜头前的新手，最受用的是「一个镜头只讲一个八拍」。拍得太满反而看不清动作，现在试拍效率高了不少。</p>
+          </div>
+        </li>
+      </ul>
+      <button class="switch-btn" id="commentSwitch" aria-expanded="false">展开更多留言</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>关于小舞大雷</h4>
+        <p>小舞大雷晃动跳舞是舞者小舞大雷的个人创作主页，持续更新律动片段、动作拆解与现场编排，欢迎把它当成练习时随手可查的节拍笔记。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">舞者档案</a></li>
+          <li><a href="#works">作品筛选</a></li>
+          <li><a href="#method">动作拆解</a></li>
+          <li><a href="#show">演出日程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <ul>
+          <li>邮箱：hello@xiaowudalei.example</li>
+          <li>工作坊预约：每周一至周五</li>
+          <li>素材授权：请注明来源与用途</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 小舞大雷晃动跳舞 原创内容主页</span>
+      <span>节奏、重心、弹性——把每一个八拍跳清楚。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      var links = siteNav.querySelectorAll('a');
+      links.forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-chips .chip'));
+  var hint = document.getElementById('resultHint');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var typeOK = (currentFilter === 'all') || (card.dataset.type === currentFilter);
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var queryOK = !q || text.indexOf(q) !== -1;
+      var visible = typeOK && queryOK;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    hint.textContent = shown ? ('共 ' + shown + ' 支作品，可继续输入关键词缩小范围。') : '没有匹配结果，试试其他关键词。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  var debounce;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounce);
+    debounce = setTimeout(applyFilter, 160);
+  });
+
+  /* 点赞、收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.toggle('liked')){
+        span.textContent = n + 1;
+        toast('已为这支晃动跳舞作品点赞');
+      } else {
+        span.textContent = n;
+      }
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        toast('已加入你的练习清单');
+      } else {
+        btn.textContent = '☆ 收藏';
+      }
+    });
+  });
+
+  /* 评论展开 */
+  var commentSwitch = document.getElementById('commentSwitch');
+  var moreComments = document.querySelectorAll('.comment-more');
+  commentSwitch.addEventListener('click', function(){
+    var expanded = commentSwitch.getAttribute('aria-expanded') === 'true';
+    moreComments.forEach(function(li){ li.classList.toggle('show', !expanded); });
+    commentSwitch.setAttribute('aria-expanded', String(!expanded));
+    commentSwitch.textContent = expanded ? '展开更多留言' : '收起留言';
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var text = '小舞大雷晃动跳舞 2026 冬季巡演';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text + ' ' + location.href).then(function(){
+        toast('演出信息与链接已复制，去分享吧');
+      }).catch(function(){ toast('分享提示：' + text); });
+    } else {
+      toast('分享提示：' + text);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小舞大雷晃动跳舞",
+  "url": "https://xiaowudalei.example/",
+  "inLanguage": "zh-CN",
+  "description": "舞者小舞大雷的个人主页，收录晃动跳舞作品合集、动作拆解教学与巡演日程。",
+  "author": {
+    "@type": "Person",
+    "name": "小舞大雷",
+    "jobTitle": "舞者 / 编舞",
+    "knowsAbout": ["晃动跳舞", "节奏律动", "重心控制"]
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "小舞大雷晃动跳舞"
+  }
+}
+</script>
+</body>
+</html>
